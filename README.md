@@ -22,6 +22,9 @@ Maintained by **[TradePass Exam Prep](https://tradepassexams.com)** — interact
 - **[`docs/nec-conductor-sizing-and-derating.md`](docs/nec-conductor-sizing-and-derating.md)** — NFPA 70 (2023/2026 NEC) `Table 310.16` ampacities, ambient/bundling derating workflow, `110.14(C)` terminal clamps, `240.4(B)/(D)` overcurrent rules, and worked Journeyman/Master examples.
 - **[`docs/epa-608-and-a2l-refrigerants.md`](docs/epa-608-and-a2l-refrigerants.md)** — `40 CFR Part 82` leak-rate math, recovery vacuum tables before/after Nov 15, 1993, ASHRAE 34 safety matrix (`A1`, `A2L`, `A3`, `B1`, `B2L`), and charging diagnostics.
 - **[`docs/contractor-plumbing-cdl-osha-reference.md`](docs/contractor-plumbing-cdl-osha-reference.md)** — NASCLA & CA CSLB markup vs. gross margin math, IPC drainage slope & venting rules, FMCSA CDL Class A air-brake PSI thresholds, and OSHA `29 CFR 1926` height/trenching cutoffs.
+- **[`docs/nascla-cslb-contractor-open-book-math.md`](docs/nascla-cslb-contractor-open-book-math.md)** — CPM Critical Path float (`TF` / `FF`), concrete/excavation swell & shrinkage cubic-yard formulas, construction liquidity ratios, and California CSLB statutory lien & HIC down-payment caps.
+- **[`docs/ipc-upc-plumbing-dfu-boiler-formulas.md`](docs/ipc-upc-plumbing-dfu-boiler-formulas.md)** — IPC/UPC sanitary grade & hydrostatic head conversions, AWWA/ABC Water Operator "pounds formula" & `CT` disinfection math, and ASME Section I High-Pressure Boiler horsepower & blowdown cycles.
+- **[`docs/nccco-nabcep-nicet-faa107-formulas.md`](docs/nccco-nabcep-nicet-faa107-formulas.md)** — NCCCO Mobile Crane net hook deductions & `29 CFR 1926.1408` power-line clearances, NABCEP cold-temperature `Voc` string sizing (`NEC 690.7`), NICET `NFPA 72` 24-hr battery standby Ah math, and FAA Part 107 thresholds.
 
 ---
 
